@@ -5,7 +5,6 @@ authors = ["n0 team", "Ruediger Klaehn <rklaehn@protonmail.com>", "nuh.dev"]
 edition = "2024"
 rust-version = "1.91"
 description = "Async BitTorrent Mainline DHT client"
-homepage = "https://github.com/n0-computer/n0-mainline"
 documentation = "https://docs.rs/n0-mainline"
 license = "MIT OR Apache-2.0"
 keywords = ["bittorrent", "torrent", "dht", "kademlia", "mainline"]
